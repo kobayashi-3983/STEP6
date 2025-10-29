@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <title>リアルタイムチャット</title>
+    <meta name="description" content="リアルタイムチャットを作ろう">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/STEP6.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  </head>
+  <body>
+    <div class="chat-container">
+      <h1>💬 リアルタイムチャット <br>~no server~</h1>
+      <div id="messages" class="messages"></div>
+      <div id="typing-indicator" class="typing-indicator">
+      </div>
+      <form id="chatform">
+        <input id ="username" type="text" placeholder="名前" required>
+      <input id="messageinput" type="text" placeholder="メッセージを入力..." required>
+      <button type="submit" id="send">送信</button>
+      </form>
+      </div>
+    <script type="module" src="ts/STEP6.ts"></script>
+  </body>
